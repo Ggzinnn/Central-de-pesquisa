@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔎 Central de Pesquisas</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow-x:hidden;
+    background:linear-gradient(
+        -45deg,
+        #0f172a,
+        #1e3a8a,
+        #312e81,
+        #0f172a
+    );
+    background-size:400% 400%;
+    animation:fundo 15s ease infinite;
+}
+
+body::before,
+body::after{
+    content:"";
+    position:fixed;
+    border-radius:50%;
+    filter:blur(100px);
+    z-index:-2;
+}
+
+body::before{
+    width:350px;
+    height:350px;
+    background:#00d4ff;
+    top:-120px;
+    left:-120px;
+}
+
+body::after{
+    width:400px;
+    height:400px;
+    background:#7c3aed;
+    bottom:-150px;
+    right:-150px;
+}
+
+.stars{
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px,#fff,transparent),
+        radial-gradient(2px 2px at 80px 60px,#00d4ff,transparent),
+        radial-gradient(1px 1px at 120px 90px,#fff,transparent),
+        radial-gradient(2px 2px at 180px 120px,#7c3aed,transparent);
+    background-size:200px 200px;
+    animation:mover 20s linear infinite;
+    opacity:.4;
+}
+
+@keyframes mover{
+    from{transform:translateY(0);}
+    to{transform:translateY(-200px);}
+}
+
+@keyframes fundo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+}
+
+h1{
+    color:white;
+    text-align:center;
+    margin-bottom:25px;
+    font-size:2.3rem;
+    text-shadow:0 0 20px rgba(255,255,255,.5);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.card{
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px) scale(1.03);
+    background:rgba(255,255,255,.15);
+    box-shadow:0 0 25px rgba(0,212,255,.3);
+}
+
+.card img{
+    width:60px;
+    height:60px;
+    border-radius:15px;
+    background:white;
+    padding:5px;
+}
+
+.nome{
+    font-size:1.1rem;
+    font-weight:bold;
+}
+
+.desc{
+    font-size:.85rem;
+    opacity:.8;
+}
+
+footer{
+    text-align:center;
+    margin-top:25px;
+    color:#dbeafe;
+}
+h5{text-align: center;
+    margin-top: 25px;
+    color:#dbeafe;}
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+<h1>🔎 Central de Pesquisas</h1>
+
+<div class="grid">
+
+<a class="card" href="https://www.google.com.br" target="_blank">
+<img src="https://www.google.com/favicon.ico">
+<div>
+<div class="nome">Google</div>
+<div class="desc">Maior buscador do mundo</div>
+</div>
+</a>
+
+<a class="card" href="https://www.bing.com" target="_blank">
+<img src="https://www.bing.com/sa/simg/favicon-trans-bg-blue-mg.ico">
+<div>
+<div class="nome">Bing</div>
+<div class="desc">Buscador da Microsoft</div>
+</div>
+</a>
+
+<a class="card" href="https://duckduckgo.com" target="_blank">
+<img src="https://duckduckgo.com/favicon.ico">
+<div>
+<div class="nome">DuckDuckGo</div>
+<div class="desc">Privacidade em primeiro lugar</div>
+</div>
+</a>
+
+<a class="card" href="https://search.brave.com" target="_blank">
+<img src="https://brave.com/favicon.ico">
+<div>
+<div class="nome">Brave Search</div>
+<div class="desc">Pesquisa independente</div>
+</div>
+</a>
+
+<a class="card" href="https://www.ecosia.org" target="_blank">
+<img src="https://www.ecosia.org/favicon.ico">
+<div>
+<div class="nome">Ecosia</div>
+<div class="desc">Plante árvores pesquisando</div>
+</div>
+</a>
+
+<a class="card" href="https://yandex.com" target="_blank">
+<img src="https://yandex.com/favicon.ico">
+<div>
+<div class="nome">Yandex</div>
+<div class="desc">Motor de busca global</div>
+</div>
+</a>
+
+<a class="card" href="https://br.search.yahoo.com" target="_blank">
+<img src="https://th.bing.com/th/id/OIF.WCCPYnR4mVFrPNQOLvqEJA?w=178&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+<div>
+<div class="nome">Yahoo</div>
+<div class="desc">Pesquisa e notícias</div>
+</div>
+</a>
+
+<a class="card" href="https://pt.wikipedia.org" target="_blank">
+<img src="https://pt.wikipedia.org/static/favicon/wikipedia.ico">
+<div>
+<div class="nome">Wikipedia</div>
+<div class="desc">Enciclopédia livre</div>
+</div>
+</a>
+
+</div>
+
+<footer>
+🌎 Todos os seus mecanismos de pesquisa favoritos em um só lugar
+<br><br>
+© 2026 Geanderson. Todos os direitos reservados.
+<br>
+Este site não possui vínculo com Google, Bing, Wikipedia, Yahoo, Brave ou outros serviços listados.
+</footer>
+
+
+</div>
+
+</body>
+</html>
